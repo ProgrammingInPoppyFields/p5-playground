@@ -4,7 +4,7 @@ A small p5.js site for visual experiments, generative art, and interactive sketc
 
 ## Live site
 
-https://programminginpoppyfields.github.io/p5-viz-playground/
+https://programminginpoppyfields.github.io/p5-playground/
 
 ## Local development
 
